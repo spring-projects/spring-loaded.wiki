@@ -1,1 +1,1 @@
-Welcome to the spring-loaded wiki!
+Welcome to the spring-loaded wiki! [wibble]
