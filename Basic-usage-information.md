@@ -32,8 +32,8 @@ If you use one of these packages as your application package prefix, it will not
 will cause logging to come out explaining the decision process in springloaded:
 
     Feb 05, 2014 11:00:51 AM org.springsource.loaded.TypeRegistry couldBeReloadable
-    INFO: WhyNotReloadable? The type org/apache/maven/model/building/ModelBuilder is using a package name 'org/apache/' which is considered
-         infrastructure and types within it are not made reloadable
+    INFO: WhyNotReloadable? The type org/apache/maven/model/building/ModelBuilder is using a package name 'org/apache/' which is 
+         considered infrastructure and types within it are not made reloadable
 
 Once a type is made reloadable the .class file it came from is watched for changes by a file system watcher thread. If there is a change (e.g. your IDE or maven build recompiles the code) the file system watcher kicks springloaded and tells it to load the new version.  To see this actually occurring you can turn on the ````verbose```` mode for SpringLoaded:
 
