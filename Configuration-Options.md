@@ -27,4 +27,4 @@ Supported key/value pairs:
 
 **Configuring via properties file**
 
-<tbd>
+tbd
