@@ -23,7 +23,7 @@ Supported key/value pairs:
 
 ````plugins=XXXX```` - a comma separated list of plugins for SpringLoaded to add to the build in set. New plugins enable reloading to play nicely with other frameworks/libraries. e.g. ````plugins=org.foo.MyPlugin,org.bar.MyOtherPlugin````
 
-````profile=grails```` - A profile represents a particular configuration of SpringLoaded options, basically a shorthand for specifying all those options individually. The grails profile turns on the options ````caching````  and ````plugins=org.springsource.loaded.SystemPropertyConfiguredIsReloadableTypePlugin````. The default cache directory will be ````<userhome>/.grails```` unless the additional options ````cacheDir```` is specified.
+````profile=grails```` - A profile represents a particular configuration of SpringLoaded options, basically a shorthand for specifying all those options individually. The grails profile turns on the options ````caching````  and ````plugins=org.springsource.loaded.SystemPropertyConfiguredIsReloadableTypePlugin````. The default cache directory will be ````<userhome>/.grails```` unless the additional option ````cacheDir```` is specified.
 
 **Configuring via properties file**
 
