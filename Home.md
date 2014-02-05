@@ -1,5 +1,5 @@
 Welcome to the spring-loaded wiki!
 
-[[Configuration options | ConfigurationOptions]]
+[[Configuration Options]]
 
 [[Diagnosing reloading problems | DiagnosingReloadingProblems]]
