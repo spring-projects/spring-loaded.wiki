@@ -27,11 +27,24 @@ Making a type reloadable is quite expensive so not everything the JVM loads goes
 
 If you use one of these packages as your application package prefix, it will not be made reloadable at the moment.  An aid in trying to diagnose when this is happening is the ````explain```` mode for springloaded, see [[Configuration Options]] for more information, but basically specifying this:
 
-    java -Dspringloaded=explain -javaagent:<pathto>/springloaded.jar -noverfy SomeJavaClass
+    java -Dspringloaded=explain -javaagent:<pathto>/springloaded.jar -noverify SomeJavaClass
 
 will cause logging to come out explaining the decision process in springloaded:
 
     Feb 05, 2014 11:00:51 AM org.springsource.loaded.TypeRegistry couldBeReloadable
     INFO: WhyNotReloadable? The type org/apache/maven/model/building/ModelBuilder is using a package name 'org/apache/' which is considered
          infrastructure and types within it are not made reloadable
+
+Once a type is made reloadable the .class file it came from is watched for changes by a file system watcher thread. If there is a change (e.g. your IDE or maven build recompiles the code) the file system watcher kicks springloaded and tells it to load the new version.  To see this actually occurring you can turn on the ````verbose```` mode for SpringLoaded:
+
+    java -Dspringloaded=verbose -javaagent:<pathto>/springloaded.jar -noverify SomeJavaClass
+
+(Beware, verbose mode is very....verbose!)
+
+    Watcher Observed last modification time change for /Users/aclement/play/grails10411/jira-reload/target/classes/br/
+            com/app/domains/CategoryController.class (lastScanTime=1391628759166)
+    Watcher Firing file changed event /Users/aclement/play/grails10411/jira-reload/target/classes/br/
+            com/app/domains/CategoryController.class
+    ReloadableType Loading new version of br/com/app/domains/CategoryController, identifying suffix OV1YS1A,
+                   new data length is 27209bytes
 
