@@ -22,7 +22,7 @@ Supported directives in the "springloaded" system property:
 
 ````verbose```` - verbose causes SpringLoaded to produce java.util.Logging output which goes into great detail on the reloading process, for example: what types is it processing? when does the filesystem watcher notice class file changes?
 
-### Logging explanations about reloading consideration
+### Explanations about classes reloading decisions
 
 ````explain```` - produces some explanation as to why springloaded is making certain decisions. For example when SpringLoaded fails to make your type reloadable and you need to know why. Is it because you used a package name it considers infrastructure and deliberately doesn't make reloadable (like org.springframework)? Explain mode will tell you that.
 
