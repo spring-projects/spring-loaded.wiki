@@ -44,7 +44,7 @@ Supported key/value pairs:
 
 ### Watching JARs
 
-The ````watchedJars```` property makes it possible to reload changed classes packaged into JAR files.
+The ````watchJars```` property makes it possible to reload changed classes packaged into JAR files.
 
 For example:
 
