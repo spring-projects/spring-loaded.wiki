@@ -53,8 +53,6 @@ For example:
 This will cause classes loaded from foo.jar and bar.jar to be considered reloadable and those jars will be watched. If the timestamps of the classes being watched within those jars changes, they will be reloaded. Note jars are not fully qualified paths.
 
 
-@TODO: Test this mechanism
-
 ### Path remapping
 
 Spring Loaded has had a ````rebasepaths```` option for, this allows it to load from location X but watch location Y for changes. Maybe it can help here, maybe not. Something like:
@@ -63,5 +61,4 @@ Spring Loaded has had a ````rebasepaths```` option for, this allows it to load f
 
 Now when things are loaded ````/a/b/c/com/foo/MyClass.class````, it will watch the file at ````/d/e/f/com/foo/MyClass.class````. Multiple path mappings can be passed (comma separated).
 
-@TODO: Test this mechanism
 
