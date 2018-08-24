@@ -44,11 +44,11 @@ Supported key/value pairs:
 
 ### Watching JARs
 
-The "watchedJars" property makes it possible to reload changed classes packaged into JAR files.
+The ````watchedJars```` property makes it possible to reload changed classes packaged into JAR files.
 
 For example:
 
--Dspringloaded=watchJars=foo.jar:bar.jar
+    -Dspringloaded=watchJars=foo.jar:bar.jar
 
 This will cause classes loaded from foo.jar and bar.jar to be considered reloadable and those jars will be watched. If the timestamps of the classes being watched within those jars changes, they will be reloaded. Note jars are not fully qualified paths.
 
@@ -57,11 +57,11 @@ This will cause classes loaded from foo.jar and bar.jar to be considered reloada
 
 ### Path remapping
 
-Spring Loaded has had a **rebasepaths** option for, this allows it to load from location X but watch location Y for changes. Maybe it can help here, maybe not. Something like:
+Spring Loaded has had a ````rebasepaths```` option for, this allows it to load from location X but watch location Y for changes. Maybe it can help here, maybe not. Something like:
 
--Dspringloaded=rebasePaths=/a/b/c=/d/e/f
+    -Dspringloaded=rebasePaths=/a/b/c=/d/e/f
 
-Now when things are loaded /a/b/c/com/foo/MyClass.class, it will watch the file at /d/e/f/com/foo/MyClass.class. Multiple path mappings can be passed (comma separated).
+Now when things are loaded ````/a/b/c/com/foo/MyClass.class````, it will watch the file at ````/d/e/f/com/foo/MyClass.class````. Multiple path mappings can be passed (comma separated).
 
 @TODO: Test this mechanism
 
